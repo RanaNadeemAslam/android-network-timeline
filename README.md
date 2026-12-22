@@ -44,6 +44,10 @@ Import dev.nadeemaslam.handoff.observeDefault and supply render. A late event fo
 
 Run `./gradlew :handoff:testDebugUnitTest`. See [Android network callbacks](https://developer.android.com/develop/connectivity/network-ops/reading-network-state) and the [battery testing guide](https://nadeemaslam.dev/blog/vpn-battery-testing).
 
+## Walkthrough
+
+[Walk through a recorded network change and download the test sheet](https://nadeemaslam.dev/blog/android-vpn-network-switch?utm_source=github&utm_medium=referral&utm_campaign=mobile_reliability&utm_content=network_readme).
+
 ## License
 
 [MIT](LICENSE) for the original project code. The Gradle wrapper is distributed under [Apache 2.0](https://github.com/gradle/gradle/blob/v8.13.0/LICENSE).
