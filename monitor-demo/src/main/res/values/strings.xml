@@ -1,0 +1,4 @@
+<resources>
+    <string name="restart">Restart recording</string>
+    <string name="waiting">Waiting for a default network…</string>
+</resources>
